@@ -1,5 +1,5 @@
 # Case study: flight booking alerts
-n[Version française](ETUDE-DE-CAS.fr.md)
+[Version française](ETUDE-DE-CAS.fr.md)
 
 An event-driven, serverless service that detected the opening of charter flight bookings and alerted paying subscribers by email and SMS. **The service has ended.** This repository documents the design; the source code is private.
 
